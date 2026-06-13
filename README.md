@@ -46,7 +46,7 @@ ChromaDB              Groq Llama 3.1
 ### Local Development
 
 ```bash
-Clone this repo
+git clone https://github.com/JayK327/Python-QA-Assistant.git
 cd python-qa-assistant
 
 python -m venv venv
